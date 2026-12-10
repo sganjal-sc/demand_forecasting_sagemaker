@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "aws-ai-ml": {
+      "checksum": "28dcc2564a8bcdfd2bf1d91adb0d7c6349080d1548f5eea76db28e442da2cad7"
+    }
+  },
+  "source": "agent-toolkit-for-aws"
+}
